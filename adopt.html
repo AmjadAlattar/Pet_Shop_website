@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Adopt</title>
+    <link rel="stylesheet" href="give_style.css">
+<style>
+.container{
+    padding-top: 50px;
+
+}
+</style>
+</head>
+<body>
+    <div class="banner">
+        <div class="navbar">
+            <a href="home.html">
+                <div>
+                    <img src="Images/Home/Pet Shop AO.png" class="logo">
+                </div>
+            </a>
+            <div class="navbarText">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="Login.php">login</a></li>
+                    <li><a href="Signup.php">signup</a></li>
+                    <li><a href="Login.php">logout</a></li>    
+                </ul>
+            </div>
+        </div>
+        <div class="container">
+            <div class="form_area">
+                <p class="title">ADOPT PET</p>
+                <form id="adoptForm">
+                    <div class="form_group">
+                        <label class="sub_title" for="name">Name</label>
+                        <input placeholder="Enter your full name" class="form_style" type="text" name="name" required>
+                    </div>
+                    <div class="form_group">
+                        <label class="sub_title" for="email">Email</label>
+                        <input placeholder="Enter your email" id="email" class="form_style" type="email" name="email" required>
+                    </div>
+                    <div class="form_group">
+                        <label class="sub_title" for="location">Location</label>
+                        <input placeholder="Enter your location" id="location" class="form_style" type="text" name="location" required>
+                    </div>
+                    <div>
+                        <button class="btn" type="submit">ADOPT</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.getElementById("adoptForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            window.location.href = "adopt_message.html";
+        });
+    </script>
+</body>
+</html>
